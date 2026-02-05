@@ -1,0 +1,219 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Forum&display=swap');
+:root {
+    --yellow: #FFD936;
+    --commonfont: "DM Sans", sans-serif;
+    --secondfont: "Forum", serif;
+    --headingcolor: #536942;
+    --testimonialbg: #F6F8F5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: var(--commonfont);
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img,
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sec-one {
+    background-image: linear-gradient(rgba(76, 76, 76, 0.582), rgba(76, 76, 76, 0)), url(../images/background/header-hero.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+
+.mobile-but {
+    background-color: var(--yellow);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.navbar-toggler-icon {
+    color: white;
+    font-weight: bold;
+}
+
+.we-all-love {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.nature {
+    font-size: 85px;
+    font-weight: 500;
+}
+
+.cta-para {
+    font-size: 16px;
+}
+
+.btn-warning {
+    background-color: var(--yellow);
+}
+
+.our-services {
+    font-size: 40px;
+    color: var(--headingcolor);
+}
+
+.hr-line {
+    width: 75px;
+    border: 2px solid var(--yellow);
+}
+
+.web-design {
+    color: var(--headingcolor);
+}
+
+.webd-para {
+    line-height: 30px;
+    font-size: 16px;
+    color: var(--headingcolor);
+}
+
+.sec-three {
+    height: 100%;
+    background-color: var(--testimonialbg);
+}
+
+.dquote-img {
+    width: 40px;
+    opacity: 0.5;
+}
+
+.testi-para {
+    font-family: var(--secondfont);
+    font-size: 24px;
+    line-height: 40px;
+    letter-spacing: -1.5px;
+    color: var(--headingcolor);
+}
+
+.testi-img {
+    width: 70px;
+    border-radius: 50%;
+}
+
+.about-us {
+    color: var(--headingcolor);
+    font-size: 12px;
+}
+
+.website-visitors {
+    font-family: var(--secondfont);
+    font-size: 35px;
+    line-height: 40px;
+    color: var(--headingcolor);
+    letter-spacing: -1.5px;
+}
+
+.para-aboutus {
+    color: var(--headingcolor);
+    letter-spacing: 0.7px;
+    line-height: 25px;
+}
+
+.findout-more {
+    font-size: 14px;
+    padding: 10px 25px;
+}
+
+.sec-five {
+    background-image: url(../images/background/footer-hero-big.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.question {
+    color: var(--headingcolor);
+    font-size: 40px;
+    letter-spacing: -2px;
+}
+
+.question-para {
+    color: var(--headingcolor);
+    letter-spacing: 0.5px;
+    line-height: 30px;
+}
+
+.talk-now {
+    font-size: 14px;
+}
+
+.mobile-dblock {
+    color: var(--headingcolor);
+    letter-spacing: 0.5px;
+}
+
+.footer-img {
+    width: 80px;
+}
+
+.natureby-colorlib {
+    color: var(--headingcolor);
+}
+
+@media(min-width: 768px) {
+    .testi-para {
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .question-para {
+        width: 85%;
+        letter-spacing: 0.8px;
+        line-height: 35px;
+    }
+    .nav-cust {
+        color: var(--headingcolor);
+    }
+    .cta-para {
+        width: 50%;
+        font-size: 18px;
+        font-weight: 300;
+    }
+}
+
+@media(min-width: 992px) {
+    .cta-para {
+        width: 40%;
+        font-size: 19px;
+        font-weight: 400;
+        line-height: 35px;
+    }
+    .testi-para {
+        width: 50%;
+    }
+    .website-visitors {
+        width: 70%;
+    }
+    .para-aboutus {
+        width: 70%;
+    }
+    .aboutus-img {
+        width: 80%;
+        line-height: 50px;
+        letter-spacing: 1px;
+    }
+    .question-para {
+        width: 45%;
+    }
+}
